@@ -1,0 +1,3 @@
+Kartik Sharma 
+Python 
+git commands = git add, git init
